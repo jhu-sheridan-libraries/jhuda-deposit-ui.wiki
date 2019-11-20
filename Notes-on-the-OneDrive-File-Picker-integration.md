@@ -35,3 +35,5 @@ For JHUDA, we will need to then recurse through any child folders found to get a
 
         const json = await results.json();
 ```
+
+See [[Sample OneDrive responses]] for example responses.
