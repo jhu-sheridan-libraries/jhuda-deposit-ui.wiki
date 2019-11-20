@@ -1,5 +1,5 @@
-[OneDrive FileItem](#onedrive-fileitem)
-[OneDrive File Picker response](#onedrive-file-picker-response)
+* [OneDrive FileItem](#onedrive-fileitem)
+* [OneDrive File Picker response](#onedrive-file-picker-response)
 
 -----------------
 
